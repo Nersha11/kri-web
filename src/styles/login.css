@@ -1,0 +1,13 @@
+.login{display:grid;grid-template-columns:1fr 460px;min-height:100vh;background:#fff}
+.login-art{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem;color:#fff;background-size:cover;background-position:center}
+.login-art h1{font-size:clamp(2rem,4vw,3.5rem)}
+.login-side{display:flex;flex-direction:column}
+.login-side header,.login-side footer{background:#10522f;color:#fff;padding:1rem 2rem;display:flex;justify-content:space-between}
+.login-side form{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1rem;padding:2rem 3rem}
+.login-side h2{text-align:center}
+.login-side input{width:100%;border-radius:6px;padding:.8rem 1rem}
+.captcha{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;border:1px solid #ccc;border-radius:8px;padding:.8rem}
+.captcha s{font:italic 700 1.8rem serif;letter-spacing:6px;margin-right:auto}
+.login-btn.login-btn{background:#3f51b5;color:#fff;border-radius:6px}
+.login-side small{text-align:center}
+@media(max-width:800px){.login{grid-template-columns:1fr}.login-art{min-height:260px}.login-side form{padding:2rem 1.5rem}}
